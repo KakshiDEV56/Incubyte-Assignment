@@ -4,7 +4,14 @@ A small event ticket booking app: a Go API, a plain HTML frontend, and PostgreSQ
 
 ## Run
 
-Follow [SETUP.md](SETUP.md). Copy `.env.example` to `.env`, then start the frontend, API, and PostgreSQL together with Docker Compose.
+From the repository root, copy the env example and start the frontend, API, and PostgreSQL together:
+
+```bash
+cp .env.example .env
+docker compose up --build
+```
+
+Open http://localhost:8080.
 
 The default database URL stays:
 
