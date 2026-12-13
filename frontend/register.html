@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Register</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">Event Tickets</a>
+      <nav id="nav-links" class="nav-links" aria-label="Main"></nav>
+    </div>
+  </header>
+  <main class="page">
+    <h1>Register</h1>
+    <p class="lede">Create an account, then log in to book tickets.</p>
+    <p id="page-message" class="message" hidden></p>
+    <form id="register-form" class="card auth-card stack">
+      <div class="field">
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" required autocomplete="name">
+      </div>
+      <div class="field">
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" required autocomplete="email">
+      </div>
+      <div class="field">
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" required autocomplete="new-password">
+      </div>
+      <button class="btn btn-primary" type="submit">Register</button>
+    </form>
+  </main>
+  <script type="module" src="js/register.js"></script>
+</body>
+</html>

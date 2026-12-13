@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">Event Tickets</a>
+      <nav id="nav-links" class="nav-links" aria-label="Main"></nav>
+    </div>
+  </header>
+  <main class="page">
+    <h1>Admin</h1>
+    <p id="page-message" class="message" hidden></p>
+    <div id="admin-denied" class="card" hidden>
+      <p>This page is for admins.</p>
+    </div>
+    <div id="admin-panel" hidden>
+      <form id="create-form" class="card stack">
+        <h2>Create event</h2>
+        <div class="admin-grid">
+          <div class="field">
+            <label for="create-code">Event code</label>
+            <input id="create-code" name="event_code" type="text" required>
+          </div>
+          <div class="field">
+            <label for="create-name">Name</label>
+            <input id="create-name" name="name" type="text" required>
+          </div>
+          <div class="field">
+            <label for="create-venue">Venue</label>
+            <input id="create-venue" name="venue" type="text" required>
+          </div>
+          <div class="field">
+            <label for="create-category">Category</label>
+            <select id="create-category" name="category" required>
+              <option value="concert">Concert</option>
+              <option value="conference">Conference</option>
+              <option value="sports">Sports</option>
+              <option value="theatre">Theatre</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="create-starts">Starts at</label>
+            <input id="create-starts" name="starts_at" type="datetime-local" required>
+          </div>
+          <div class="field">
+            <label for="create-price">Ticket price</label>
+            <input id="create-price" name="ticket_price" type="number" min="0" step="0.01" required>
+          </div>
+          <div class="field">
+            <label for="create-seats">Seats available</label>
+            <input id="create-seats" name="seats_available" type="number" min="0" step="1" required>
+          </div>
+        </div>
+        <button class="btn btn-primary" type="submit">Create event</button>
+      </form>
+      <h2>Upcoming events</h2>
+      <div id="admin-event-list"></div>
+    </div>
+  </main>
+  <script type="module" src="js/admin.js"></script>
+</body>
+</html>

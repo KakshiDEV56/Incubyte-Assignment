@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Upcoming events</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">Event Tickets</a>
+      <nav id="nav-links" class="nav-links" aria-label="Main"></nav>
+    </div>
+  </header>
+  <main class="page">
+    <h1>Upcoming events</h1>
+    <p class="lede">Browse events and book tickets.</p>
+    <p id="page-message" class="message" hidden></p>
+    <form id="filter-form" class="card filter-form">
+      <div class="field">
+        <label for="filter-name">Name</label>
+        <input id="filter-name" name="name" type="text" autocomplete="off">
+      </div>
+      <div class="field">
+        <label for="filter-venue">Venue</label>
+        <input id="filter-venue" name="venue" type="text" autocomplete="off">
+      </div>
+      <div class="field">
+        <label for="filter-category">Category</label>
+        <select id="filter-category" name="category">
+          <option value="">Any</option>
+          <option value="concert">Concert</option>
+          <option value="conference">Conference</option>
+          <option value="sports">Sports</option>
+          <option value="theatre">Theatre</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="filter-from">From</label>
+        <input id="filter-from" name="from" type="date">
+      </div>
+      <div class="field">
+        <label for="filter-to">To</label>
+        <input id="filter-to" name="to" type="date">
+      </div>
+      <div class="field">
+        <label for="filter-min-price">Min price</label>
+        <input id="filter-min-price" name="min_price" type="number" min="0" step="0.01">
+      </div>
+      <div class="field">
+        <label for="filter-max-price">Max price</label>
+        <input id="filter-max-price" name="max_price" type="number" min="0" step="0.01">
+      </div>
+      <div class="filter-actions">
+        <button class="btn btn-primary" type="submit">Search</button>
+        <button class="btn btn-secondary" type="button" id="filter-clear">Clear</button>
+      </div>
+    </form>
+    <div id="event-list"></div>
+  </main>
+  <script type="module" src="js/index.js"></script>
+</body>
+</html>
