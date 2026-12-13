@@ -4,13 +4,13 @@ A small event ticket booking app: a Go API, a plain HTML frontend, and PostgreSQ
 
 ## Run
 
-From the repository root:
+Follow [SETUP.md](SETUP.md). Copy `.env.example` to `.env`, then start the frontend, API, and PostgreSQL together with Docker Compose.
 
-```bash
-docker compose up --build
+The default database URL stays:
+
+```text
+postgres://event:event@postgres:5432/eventbooking?sslmode=disable
 ```
-
-Open http://localhost:8080.
 
 The seeded admin is `admin@example.com` / `adminpass123`. Registration creates a normal user. Login stores a JWT in an HttpOnly cookie. Logout clears that cookie.
 
