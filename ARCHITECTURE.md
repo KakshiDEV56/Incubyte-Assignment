@@ -21,7 +21,7 @@ flowchart LR
   Repo --> DB
 ```
 
-The system is three containers started from one Docker Compose file: nginx for the frontend, a Go API for the backend, and PostgreSQL for persistence. GitHub Actions runs the backend tests, the frontend tests, and a Trivy scan of the repository. The pipeline does not deploy.
+The system is three containers started from one Docker Compose file: nginx for the frontend, a Go API for the backend, and PostgreSQL for persistence. GitHub Actions runs the backend tests and the frontend tests. The pipeline does not deploy.
 
 The browser loads plain HTML, CSS, and JavaScript from nginx. The same nginx process proxies `/api` to the Go service, so the browser talks to one origin. The API is a Gin application. A request passes through JWT middleware, then an HTTP handler, then a service, then a repository. Handlers do not open database connections. Services depend on repository interfaces, and the pgx implementations of those interfaces are the only code that talks to PostgreSQL.
 

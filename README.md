@@ -23,7 +23,7 @@ cd backend && go test ./...
 cd frontend && npm test
 ```
 
-GitHub Actions runs both test suites and a Trivy filesystem scan. Nothing is deployed.
+GitHub Actions runs both test suites. Nothing is deployed.
 
 ## My AI Usage
 
